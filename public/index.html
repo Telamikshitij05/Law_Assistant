@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LawAssist | Legal Intelligence</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- OCR Engine -->
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="brand">
+            <div class="brand-icon">⚖</div>
+            <div>
+                <h2>LawAssist</h2>
+                <span>LEGAL INTELLIGENCE</span>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#search">Law Search</a>
+            <a href="#documents">Documents</a>
+        </nav>
+
+        <div class="nav-tag">INDIA LAW</div>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="badge">
+                    ● LEGAL KNOWLEDGE MADE SIMPLE
+                </div>
+
+                <h1>
+                    Understand the law.<br>
+                    <span>Know your rights.</span>
+                </h1>
+
+                <p>
+                    Search Indian laws, discover relevant legal sections,
+                    and understand complex legal documents in simple language.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#search" class="primary-btn">
+                        Explore Laws →
+                    </a>
+
+                    <a href="#documents" class="secondary-btn">
+                        Analyze Document
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <strong>24/7</strong>
+                        <span>Legal information access</span>
+                    </div>
+
+                    <div>
+                        <strong>OCR</strong>
+                        <span>Document text extraction</span>
+                    </div>
+
+                    <div>
+                        <strong>Simple</strong>
+                        <span>Easy language explanations</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="visual-card">
+
+                    <div class="visual-top">
+                        <span>LEGAL ASSISTANT</span>
+                        <span>✦</span>
+                    </div>
+
+                    <div class="law-symbol">⚖</div>
+
+                    <h3>Justice through knowledge</h3>
+
+                    <p>
+                        Explore legal information with clarity,
+                        confidence and simplicity.
+                    </p>
+
+                    <div class="visual-line"></div>
+
+                    <div class="visual-bottom">
+                        <span>INDIAN LAW DATABASE</span>
+                        <span>LA — 01</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SEARCH SECTION -->
+        <section class="section" id="search">
+
+            <div class="section-heading">
+                <span class="section-label">LEGAL RESEARCH</span>
+                <h2>Find the law you need</h2>
+                <p>
+                    Enter your legal question, keywords or section number.
+                </p>
+            </div>
+
+            <div class="search-box">
+
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="text"
+                    id="lawQuery"
+                    placeholder="e.g. What is theft? / Section 303 / fraud..."
+                >
+
+                <button id="searchBtn">
+                    Search Laws
+                </button>
+
+            </div>
+
+            <div id="searchStatus" class="status"></div>
+
+            <div id="results" class="results-grid"></div>
+
+        </section>
+
+        <!-- DOCUMENT SECTION -->
+        <section class="section document-section" id="documents">
+
+            <div class="section-heading">
+                <span class="section-label">DOCUMENT AUTOMATION</span>
+                <h2>Understand your documents</h2>
+                <p>
+                    Upload an image of a legal document. OCR will extract the text
+                    and provide a basic simplified explanation.
+                </p>
+            </div>
+
+            <div class="upload-card">
+
+                <label for="documentInput" class="upload-area">
+
+                    <div class="upload-icon">↑</div>
+
+                    <h3>Upload your document</h3>
+
+                    <p>
+                        Click here to select an image (PNG, JPG, JPEG)
+                    </p>
+
+                    <span class="upload-limit">
+                        Image-based document
+                    </span>
+
+                </label>
+
+                <input
+                    type="file"
+                    id="documentInput"
+                    accept=".jpg,.jpeg,.png,image/jpeg,image/png"
+                    hidden
+                >
+
+                <div id="fileName"></div>
+
+                <button id="ocrBtn" class="primary-btn ocr-btn" disabled>
+                    Extract & Explain Text
+                </button>
+
+                <div id="ocrStatus" class="status"></div>
+
+                <div id="ocrProgressContainer" class="progress-container">
+                    <div id="ocrProgress"></div>
+                </div>
+
+                <div id="documentResult" class="document-result">
+
+                    <div class="result-panel">
+                        <h3>Extracted Text</h3>
+                        <pre id="extractedText"></pre>
+                    </div>
+
+                    <div class="result-panel">
+                        <h3>Easy Language Explanation</h3>
+                        <div id="simpleText"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- DISCLAIMER -->
+        <section class="disclaimer">
+            <strong>Important Notice</strong>
+            <p>
+                LawAssist provides general legal information for educational purposes.
+                It is not a substitute for advice from a qualified lawyer.
+                Legal applicability depends on the facts and circumstances of each case.
+                This demo uses sample law records and basic text-matching logic.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="brand footer-brand">
+            <div class="brand-icon">⚖</div>
+            <div>
+                <h2>LawAssist</h2>
+                <span>LEGAL INTELLIGENCE</span>
+            </div>
+        </div>
+
+        <p>© 2026 LawAssist — Law made easier to understand.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
